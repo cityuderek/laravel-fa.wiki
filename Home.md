@@ -12,7 +12,7 @@ Example:
     "v4" => [
         "v5" => 555
     ]
-];
+];`
 varDumpToJStr($arr);`
 
 Log:
