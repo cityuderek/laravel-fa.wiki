@@ -3,7 +3,7 @@ Welcome to the laravel-fa wiki!
 
 Features:
 - Inject API return code class
-# app/Gj/Http/GjApiRc.php
+//// app/Gj/Http/GjApiRc.php
 <?php
 namespace App\Gj\Http;
 
@@ -11,7 +11,7 @@ use Fa\Http\FaApiRc;
 
 class GjApiRc extends FaApiRc{
 
-# app/Providers/AppServiceProvider.php
+//// app/Providers/AppServiceProvider.php
 class AppServiceProvider extends ServiceProvider
 {
 
